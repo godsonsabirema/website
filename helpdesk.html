@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNEB UACE 2026 Helpdesk</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <p>UNEB UACE 2026 Candidate Support Portal</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="helpdesk.html" aria-current="page">Helpdesk</a></li>
+                <li><a href="results.html">Results</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Helpdesk Enquiry Form</h1>
+            <p>Candidates, parents and schools can send an enquiry using the form below. Fields marked with * are compulsory.</p>
+
+            <form action="#" method="post">
+                <label for="fullname">Full name *</label>
+                <input type="text" id="fullname" name="fullname" placeholder="e.g. Namukasa Sarah" required>
+
+                <label for="email">Email address *</label>
+                <input type="email" id="email" name="email" placeholder="e.g. name@example.com" required>
+
+                <label for="phone">Telephone number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="e.g. 0772123456" pattern="0[0-9]{9}" title="Enter 10 digits starting with 0, for example 0772123456" required>
+
+                <label for="index">UACE index number *</label>
+                <input type="text" id="index" name="index" placeholder="U0123/456" pattern="U[0-9]{4}/[0-9]{3}" title="The letter U, then 4 digits, a forward slash and 3 digits. Example: U0123/456" required>
+
+                <label for="district">District *</label>
+                <select id="district" name="district" required>
+                    <option value="">Choose a district</option>
+                    <option value="Kampala">Kampala</option>
+                    <option value="Wakiso">Wakiso</option>
+                    <option value="Mukono">Mukono</option>
+                    <option value="Jinja">Jinja</option>
+                    <option value="Gulu">Gulu</option>
+                    <option value="Mbarara">Mbarara</option>
+                </select>
+
+                <fieldset>
+                    <legend>Who is asking? *</legend>
+                    <label class="option"><input type="radio" name="person" value="Candidate" required>Candidate</label>
+                    <label class="option"><input type="radio" name="person" value="Parent">Parent</label>
+                    <label class="option"><input type="radio" name="person" value="School">School</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Topic of the enquiry</legend>
+                    <label class="option"><input type="checkbox" name="topic" value="Timetable">Timetable</label>
+                    <label class="option"><input type="checkbox" name="topic" value="Results">Results</label>
+                    <label class="option"><input type="checkbox" name="topic" value="Registration">Registration</label>
+                    <label class="option"><input type="checkbox" name="topic" value="Malpractice">Reporting malpractice</label>
+                    <label class="option"><input type="checkbox" name="topic" value="Other">Other</label>
+                </fieldset>
+
+                <label for="message">Your message *</label>
+                <textarea id="message" name="message" rows="6" placeholder="Type your enquiry here" required></textarea>
+
+                <button type="submit">Submit enquiry</button>
+                <a class="button" href="https://uneb.ac.ug" target="_blank" rel="noopener">UNEB SITE</a>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contact us (Toll-free hotline): 0800-211-077</p>
+        <p>Find us: Plot 35 Martyrs' Way, Ntinda, Nakawa Division, Kampala (P.O. Box 7066, Kampala)</p>
+        <p>&copy; 2026 Uganda National Examinations Board. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

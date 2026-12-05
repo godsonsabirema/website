@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNEB UACE 2026 Results</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <p>UNEB UACE 2026 Candidate Support Portal</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="timetable.html">Timetable</a></li>
+                <li><a href="helpdesk.html">Helpdesk</a></li>
+                <li><a href="results.html" aria-current="page">Results</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h1>Check Your Results</h1>
+            <p>Enter your UACE index number in the search box and press Search to see your results.</p>
+            <p class="hint">Format: the letter U, then 4 digits, a forward slash, then 3 digits. Example: U0123/456</p>
+
+            <form action="results.html" method="get">
+                <label for="indexsearch">Index number</label>
+                <div class="search-box">
+                    <input type="search" id="indexsearch" name="index" placeholder="U0123/456" pattern="U[0-9]{4}/[0-9]{3}" title="The letter U, then 4 digits, a forward slash and 3 digits. Example: U0123/456" required>
+                    <button type="submit">Search</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Contact us (Toll-free hotline): 0800-211-077</p>
+        <p>Find us: Plot 35 Martyrs' Way, Ntinda, Nakawa Division, Kampala (P.O. Box 7066, Kampala)</p>
+        <p>&copy; 2026 Uganda National Examinations Board. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
